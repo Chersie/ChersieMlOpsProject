@@ -1,0 +1,8 @@
+defaults:
+  - data: imdb
+  - model: distilbert
+  - train: default
+  - mlflow: local
+  - export: onnx
+  - infer: default
+  - _self_

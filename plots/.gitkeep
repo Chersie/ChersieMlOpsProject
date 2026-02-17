@@ -1,0 +1,2 @@
+# This directory stores generated plots (loss, accuracy, F1)
+# Plots are generated during training and saved here

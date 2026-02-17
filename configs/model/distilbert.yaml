@@ -1,0 +1,6 @@
+name: distilbert-base-uncased
+num_labels: 2
+max_length: ${data.max_length}
+lr: 2e-5
+weight_decay: 0.01
+warmup_ratio: 0.06

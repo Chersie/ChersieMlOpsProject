@@ -1,0 +1,9 @@
+input_path: ${oc.env:IMDB_INFER_INPUT,${hydra:runtime.cwd}/data/examples/texts.txt}
+output_path: ${oc.env:IMDB_INFER_OUTPUT,${hydra:runtime.cwd}/outputs/predictions.jsonl}
+
+use_onnx: false
+checkpoint_path: null
+onnx_path: ${export.output_dir}/model.onnx
+
+batch_size: 32
+max_length: ${data.max_length}

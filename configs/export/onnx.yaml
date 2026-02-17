@@ -1,0 +1,5 @@
+enabled: true
+output_dir: ${oc.env:IMDB_ONNX_DIR,${hydra:runtime.cwd}/artifacts/onnx}
+onnx_filename: model.onnx
+opset_version: 14 # Use opset 14 for compatibility with onnxscript
+checkpoint_path: null # Optional: specify checkpoint path, otherwise auto-detects
